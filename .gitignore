@@ -1,0 +1,31 @@
+# Archivos compilados (Bytecode)
+*.class
+*.jar
+*.war
+*.ear
+*.db
+
+# Carpetas de construcción
+bin/
+build/
+target/
+out/
+
+# Archivos de configuración de IDEs
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+*.iws
+.vscode/
+.nbworkspace/
+.nbproject/
+
+# Logs y temporales
+*.log
+tmp/
+
+# Archivos del sistema (macOS/Linux)
+.DS_Store
+Thumbs.db
